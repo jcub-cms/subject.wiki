@@ -9,12 +9,22 @@ The weekly schedule is planned so that you (in order):
 
 > For example, the learning videos/courses listed for Week 5 should be watched following the Week 5 lecture.
 
-### Lectures
+## Lectures
 PowerPoint lecture notes and video recordings can all be found on [LearnJCU](https://learnjcu.jcu.edu.au).
 
-### Practical Submissions
+## Practical Submissions
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you. Ensure that you show your journal entry to your tutor before you leave the practical class.
 
+### Learning Journal Contents:
+
+For each week, complete an entry that includes at least the following (you could use one big table or different organisations, but include these points):
+
+- Week
+- Learning Activities
+- Resources/Links
+- Estimated Hours
+- Content Insights
+- Career or Employability Insights
 
 # Quick Links
 **Weeks:** | [1](#week-1---subject-intro--web-design-basics) | [2](#week-2---overview-of-cmss) | [3](#week-3---wordpress-installation-settings-content-navigation-using-themes-and-plugins) | [4](#week-4---development-and-deployment-workflows) | [5](#week-5---wordpress-developing-child-themes) | [6](#week-6---projectclient-introduction-group-project-management) | [7](#week-7---php-programming) | [8](#week-8---wordpress-developing-custom-themes) | [9](#week-9---css-pre-processing-with-sass) | [10](#week-10---securing-wordpress) | [Practicals](#practicals) |
