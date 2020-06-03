@@ -17,7 +17,9 @@ Each week, you will receive a mark for participating in these practical sessions
 
 ### Learning Journal Contents:
 
-For each week, complete an entry that includes at least the following (you could use one big table or different organisations, but include these points):
+One good way to complete your learning journal is with a PebblePad ePortfolio (NOT Journal Entry), with a new tab for each week.
+
+For each week, complete an entry that includes at least the following points:
 
 - Week
 - Learning Activities
