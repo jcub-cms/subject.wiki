@@ -1,4 +1,4 @@
-Welcome to the subject wiki!
+Welcome to the CP3402 subject wiki!
 
 * [Calendar](Calendar)
 * [Resources](Resources)
