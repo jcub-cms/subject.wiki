@@ -5,22 +5,21 @@
 
 The weekly schedule is planned so that you (in order):
 
-1. **Lecture** - Watch the lecture
+1. **Lecture** - Attend the lecture
 2. **Independent Learning** - Watch the learning videos or do other explicit learning and record your learning in your learning journal
-3. **Practical** - Start working on the related practical task/s (due in/by your session the following week)
-4. **Help Session** - attend the online session for extra demos, tips, challenges and ask questions.
+3. **Practical** - Start working on the related practical task/s
 
-> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 lecture and before you come to the week 5 online help session. Once you've learned from those, start work on prac 5, which would be due in week 6.
+> For example, the learning videos/courses listed for Week 5 (developing child themes) should be watched following the Week 5 in-class lecture. Once you've learned from those, start work on prac 5, which would be due in week 6.
 
 ## Lectures
 
-PowerPoint lecture notes and video recordings can all be found on [LearnJCU](https://learnjcu.jcu.edu.au).
+PowerPoint lecture notes and any other provided material for lectures can be found on [LearnJCU](https://learnjcu.jcu.edu.au).
 
 ## Practical Submissions
 
 Each week, you will receive a mark for participating in these practical sessions effectively and achieving the goals (tasks) set for you.
 
-Ensure that you upload your practical work and complete your journal entry properly before the end of the week.
+Ensure that you upload your practical work and a link to your completed journal entry properly before the end of the week. You do need to complete a proper learning journal entry for every week.
 
 ### Learning Journal Contents
 
@@ -43,8 +42,10 @@ The goals of your journal are:
 Here are some guidelines:  
 
 - This is a "learning journal" not just a record of all the things you did in the subject. So, if you spent 3 hours fixing an error or designing a site, you don't put that here. But if while fixing the error, you decided to learn more about the issue through training, then that goes in your learning journal.
+- The "Learning Activities" section is not a general catch-all for things you did, it is only for recording explicit learning activities. Things like doing the prac, solving a problem, making a site... are NOT to go here. Watching a learning course, doing a tutorial, getting expert advice, going to/watching a seminar... are all activities with the explicit purpose of learning; these go here.
 - Think of this as a useful resource for yourself. If you find a good learning resource, include the link so that weeks later, you can look back in your journal and find it easily again.
 - The first few sections can be brief, but the last two sections require you to reflect, think and write clearly what your insights were. Use complete sentences and record your insights so that you will understand them when you read them again in a few weeks.
+- Let's be real. Sometimes you don't get any decent insights. Don't make up stuff (lies) to make it look like you've completed the work. Do you think that's what your company will want?
 
 Examples of fairly poor (part marks) insights might be:
 
@@ -59,7 +60,7 @@ Examples of good (higher marks) insight might be:
 ## Week 1 - Subject Intro & Web Design Basics
 
 **Relevance to Assessment:** _Assignments, Practicals_  
-**Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development/welcome?u=2223545)  
+**Learning Resources:** [Introduction to Web Design and Development](https://www.linkedin.com/learning/introduction-to-web-design-and-development-14628245/)  
 **Practical:** [Basic Web Design](#prac-1---basic-web-design)
 
 ## Week 2 - Overview of CMSs
@@ -141,6 +142,8 @@ Examples of good (higher marks) insight might be:
 
 >**Task:** Your task in the first prac is to make a _very_ simple website for your _startup business_ for assignment 1 and publish it online (submit the URL). The site should have at least 3 pages (or sections for a single-page design) and contain enough content that a reasonable person would understand your startup business; including text and images.
 
+>**Submit:** A link to your site. You must also submit a link to your learning journal every week.
+
 Although your assignments are to be done using a CMS, this prac asks you to create a static website.  
 You are welcome to use [Bootstrap](http://getbootstrap.com) or any other non-CMS technology, including templates/examples you find online, BUT you may **NOT** use a site builder like Wix, SquareSpace, Weebly... You need to write the HTML yourself as that's the learning outcome here.
 
@@ -156,6 +159,8 @@ To get you started, we have arranged a **ONE TIME ONLY** deal with SiteGround. Y
 _Publish_ your simple site in a folder called _startup_  
 For more details on publishing to SiteGround, see their [tutorials](https://www.siteground.com/tutorials/).
 
+If you do not have any other preference, we suggest customising a [Bootstrap example](https://getbootstrap.com/docs/5.1/examples) and publishing to [GitHub Pages](https://pages.github.com) will be the easiest and give you some good experience with those useful technologies.
+
 If you have your own laptop, now might be a good time to start getting the following installed and setup:
 
 - [PHPStorm](https://www.jetbrains.com/phpstorm/) (with [JetBrains account](https://www.jetbrains.com/shop/eform/students)) or [VS Code](https://code.visualstudio.com/) or [Atom IDE](http://atom.io) or whatever you prefer.
@@ -168,32 +173,44 @@ If you did _not_ finish prac 1 (including uploading), then you should note that 
 
 >**Task:** make a start on assignment 1 using the [Joomla CMS](http://joomla.org). Again, it can be very simple at this stage. Your new site should look different than a default Joomla install and look like a site for your startup, so customise/change the template and its properties and make sure you have pages/text/images appropriate for your startup.
 
-For now (this prac and assignment 1), you may work directly on the live site online (e.g. use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
+>**Submit:** A link to your Joomla site (and of course, every week, a link to your journal entry)
+
+For now (this prac and assignment 1), you may work directly on the live site online (e.g., use the 1-click Joomla installer through a hosting provider), but later you will need to have a local development environment with your sites installed there.
 
 ## Prac 3 - WordPress CMS & Group Interviews
 
 >**Task:** create a simple WordPress site for your startup (first assignment), either locally or hosted online; and complete the group-formation task described below.
 
+>**Submit:** A link to your WordPress site (or you can demo this to your tutor), and (as always) a link to your learning journal (which will contain your notes from the group formation task).
+
 You can re-use everything from the site you made last week in Joomla, so this task is focused more on learning and using WordPress rather than developing content and design for your site.
 
-**Group formation:** Soon, you will start work on your major group project, and so we need to form your groups. You are free to choose your own groups (of 4-5 people), but this week we will complete a "job interview style" exercise to try and enhance our chances of choosing well.  
+**Group formation:** Soon (not yet), you will start work on your major group project, and so we need to form your groups. You are free to choose your own groups, but this week we will complete a "job interview style" exercise to try and enhance our chances of choosing well.  
+Group size = 4 people (we will accept groups of 3 or 5 only where necessary due to class size)
+ 
 **External students:** do this via public Slack messages in #externalcp3402  
+
 **Internal students:** meet with everyone else in the class (round robin style) and conduct a **one minute** interview, taking notes.  
-Think about questions that could help you probe for attributes of good group members... working style, availablility, diligence, shared expectations...  
-You need to take notes and record your findings and experience in your learning journal.  
+Think about questions that could help you probe for attributes of good group members... working style, availability, diligence, shared expectations...  
+
+You need to **take notes and record your findings and experience in your learning journal**.  
 Note: this experience should provide you with excellent material for recording employment-focused insights for your journal. Make the most of it.
 
 ## Prac 4 - Local Development & Deployment
 
->**Task:** get a local development environment setup and be able to deploy your local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost.
+>**Task:** Our eventual goal is to have a good local development environment setup and be able to deploy our local sites to "production". Note that you don't have to have this totally figured out today; it will take time to experiment with different options and adjust your system as you learn and try new things. 
 
-If you're working on a JCU computer, your options are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
+>**Submit:** For this prac, you need to be able to demonstrate a dynamic site with a database (either a CMS or code+DB) running on your localhost. You can do this with screenshots that show the site and URL in your browser and a description of what you used to setup your local environment, or a live demo to your tutor.
 
-If you have already got a local development + deployment workflow going, then continue to work on your sites according to the assignment requirements (e.g. have you got plugins/extensions installed?).
+If you're working on a JCU computer, your options for a local dev environment are more limited, but you can use [this custom version of WPDistillery vagrant](http://github.com/lindsaymarkward/WPDistillery) (or even [USB WebServer](http://usbwebserver.net/webserver)) to run a local environment. You will need to export your work to take with you when you leave.
+
+Continue to work on your sites according to the assignment requirements (e.g. have you got plugins/extensions installed?).
 
 ## Prac 5 - WordPress Child Themes
 
->**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations.
+>**Task:** using either your first assignment or another WordPress site, create a child theme with at least 6 visible customisations. 
+
+>**Submit:** upload a zip file of the code for your child theme.
 
 If you're using Varying Vagrant Vagrants (VVV) and the topdown dashboard, you can use it to start your new child theme.  
 Otherwise, [follow the developer docs](https://developer.wordpress.org/themes/advanced-topics/child-themes) to create a folder inside themes with the recommended naming convention, copy or create a new `style.css` file (and remember to refer to the parent theme in the comment, e.g. if the parent theme were "twentysixteen", `Template: twentysixteen`), and create `functions.php` to enqueue the style file(s), as explained in class (see notes).
@@ -202,13 +219,15 @@ You might like to use your browser's **inspector** to make live changes, then co
 
 ## Prac 6 - Group Setup
 
->**Task:** complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board.
+>**Task:** Complete setting up all of the teamwork tools, make at least one GitHub commit (see a message in your integrated/linked Slack group), and complete your group agreement in your project board. 
+
+>**Submit:** Each student provide links to your teamwork tools: Slack channel, GitHub repo and Trello board or GitHub project - containing something you have contributed to the planning for your project or initial group setup.
 
 Please meet with your team to talk about your project plan. Start getting organised:
 
 - **COMMUNICATION** - (everyone) You will have been added to a private group on **Slack** (check this now)
 - **VERSION CONTROL** - (everyone) Login to **GitHub**, then create or join your group's GitHub repo _**using the GitHub Classroom link provided in the assignment details.**_
-    If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group name so that it's easy to find (e.g. cp3402-2021-team01).
+    If you are first to create the GitHub repo, then when asked for your repo name, it should be the same as your Slack group team name/number so that it's easy to find (e.g., team34).
 - **PROJECT PLANNING** - (one person) _copy_ the [Trello template board](https://trello.com/b/07nYDApo/web-project-dev-template), **make sure it is _public_** and add all of the other team members.  
     You do not need to use your Trello board in the way that this template is set out - it's just an example. How you do things is up to you, but the **group agreement** needs to stay on your board. Everything else is your choice.  
     _Option: If you would prefer to use [GitHub Projects](https://help.github.com/articles/about-project-boards/) instead of Trello, that is fine._ GitHub Projects is more suitable if you want to focus your tasks more in terms of code and "issues".  
@@ -252,7 +271,9 @@ Use **GitHub** to keep track of changes to code. You should probably set your re
 
 ## Prac 7 - PHP
 
->**Task:** write and publish PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial.
+>**Task:** write and run PHP code to demonstrate your understanding of the features/skills below. The content of the page/site is up to you but it must be original and cannot come from some PHP tutorial. 
+
+>**Submit:** Upload your PHP file/s.
 
 If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkward/theadviceshop), get it running, and then update it by making a proper login system and other nice enhancements.
 
@@ -270,6 +291,8 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 
 >**Task:** demonstrate your ability to use Sass and a suitable workflow (preferably automated) for creating CSS in a simple new website (not WordPress). Again, the content of the page/site is up to you but it must be original and cannot come from some Sass tutorial.
 
+>**Submit:** Upload all the files needed as part of your Sass+site including any required for your workflow (e.g., your scss file, html file/s, any setup files for something like Gulp/Grunt, etc.).
+
 **You must demonstrate (at least):**
 
 - variables
@@ -277,7 +300,7 @@ If you like, you can fork [The Advice Shop site](https://github.com/lindsaymarkw
 - mixins
 - extend/inheritance
 
-**Note:** To use Sass on the JCU Lab Macs:
+**Note:** To use Sass on the JCU Lab Macs: (outdated)
 
 - As the installation instructions say, you can install Sass by downloading the package for your operating system [from GitHub](https://github.com/sass/dart-sass/releases/latest) and [adding it to your `PATH`](https://katiek2.github.io/path-doc/).
 - Test it using, as an example, `sass input.scss output.css`  
